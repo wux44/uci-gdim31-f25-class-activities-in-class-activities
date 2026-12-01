@@ -64,6 +64,10 @@ The original code uses Vector3.forward, which always moves the Muskrat along the
 ### W9
 - Plannning to do a 2D final project 
 
+### W10
+Drawing Link: https://drive.google.com/file/d/1jOs5CfMj_dBf7i_UiJG4iC5tgxaCv1Ku/view?usp=sharing 
+- Planned out how I want to showcase the rarity counts while game in HUD 
+
 ## Open-Source Assets
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
 - Low-poly environment: https://assetstore.unity.com/packages/3d/environments/landscapes/low-poly-simple-nature-pack-162153 
